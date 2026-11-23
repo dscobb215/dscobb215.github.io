@@ -1,0 +1,123 @@
+/*
+  ITD110 Zen Garden Project
+  Your name: Daylen Cobb
+  Your design concept (one sentence): I gonna go for a modern real estate website style design using navy blues, whites, greys, blacks, and beiges.
+
+  All of your CSS goes in this file.
+*/
+
+
+html {
+  font-size: 16px;
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  line-height: 1.6;
+  color: var(--text-main);
+  background-color: var(--bg-page);
+  background-image:
+    radial-gradient(circle at 12% 18%, rgba(14, 124, 123, 0.05) 0, transparent 36%),
+    radial-gradient(circle at 88% 8%, rgba(22, 58, 95, 0.05) 0, transparent 40%);
+}
+
+a:hover {
+  color: var(--accent-teal);
+}
+
+:focus-visible {
+  outline: 3px solid var(--focus-ring);
+  outline-offset: 2px;
+  border-radius: 2px;
+}
+
+/* Skip Link */
+#skip-link {
+  position: absolute;
+  top: -100px;
+  left: 16px;
+  z-index: 1000;
+  padding: 10px 16px;
+  background: var(--navy-dark);
+  color: #ffffff;
+  font-weight: 600;
+  text-decoration: none;
+  border-radius: var(--radius-sm);
+}
+
+#skip-link:focus {
+  top: 12px;
+}
+
+/* Class Project Disclaimer Banner */
+#disclaimer {
+  background-color: #fffbeb;
+  border-bottom: 2px solid #f59e0b;
+  color: #451a03;
+  padding: 10px 20px;
+  font-size: 0.875rem;
+}
+
+#disclaimer p {
+  max-width: var(--max-width);
+  margin: 4px auto;
+}
+
+#disclaimer a {
+  color: #92400e;
+  font-weight: 600;
+}
+
+/* Site Header & Utility Navigation */
+#site-header {
+  background: linear-gradient(135deg, var(--navy-dark) 0%, var(--navy-primary) 100%);
+  color: #ffffff;
+  border-bottom: 4px solid var(--accent-teal);
+  box-shadow: var(--shadow-md);
+}
+
+#utility-nav {
+  background-color: rgba(8, 20, 31, 0.55);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+#utility-nav ul {
+  list-style: none;
+  margin: 0 auto;
+  padding: 8px 20px;
+  max-width: var(--max-width);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 8px 20px;
+}
+
+#utility-nav a {
+  color: #e2e8f0;
+  font-size: 0.8125rem;
+  font-weight: 500;
+  text-decoration: none;
+  display: inline-block;
+  padding: 2px 4px;
+}
+
+#utility-nav a:hover {
+  color: #5eead4;
+  text-decoration: underline;
+}
+
+#utility-nav li:last-child a {
+  color: #fcd34d;
+  font-weight: 600;
+}
+
+@media (max-width: 768px) {
+  #utility-nav ul {
+    justify-content: flex-start;
+    gap: 6px 14px;
+  }
+
+}
