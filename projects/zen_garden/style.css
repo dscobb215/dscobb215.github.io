@@ -121,6 +121,9 @@ a:hover {
   }
 
 
+/*-----------------line break-------------------*/
+
+
 /* 1. Reset defaults and set the yellow bar */
 #main-nav {
   background-color: #ffd54f; /* Warm, readable yellow */
@@ -184,7 +187,6 @@ a:hover {
 }
 
 
-/* Body Stuff */
 
 .main-nav {
   display: flex !important; /* Overrides display: none on mobile */
@@ -201,4 +203,7 @@ a:hover {
   flex-shrink: 0;
 }
 
-}	
+#utility-nav-container {
+display: flex;
+justify-content: space-between;
+}
