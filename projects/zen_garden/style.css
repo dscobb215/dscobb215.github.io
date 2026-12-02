@@ -1,7 +1,7 @@
 /*
   ITD110 Zen Garden Project
   Your name: Daylen Cobb
-  Your design concept (one sentence): I gonna go for a modern newspaper website style design using navy blues, whites, greys, blacks, and beiges.
+  Your design concept (one sentence): I gonna go for a modern university website style design using whites, greys, blacks, yellows, oranges, and beiges.
 
   All of your CSS goes in this file.
 */
@@ -10,18 +10,15 @@
 html {
   font-size: 16px;
   scroll-behavior: smooth;
+  font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
 }
 
 body {
   margin: 0;
   padding: 0;
-  font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
   line-height: 1.6;
   color: var(--text-main);
-  background-color: var(--bg-page);
-  background-image:
-    radial-gradient(circle at 12% 18%, rgba(14, 124, 123, 0.05) 0, transparent 36%),
-    radial-gradient(circle at 88% 8%, rgba(22, 58, 95, 0.05) 0, transparent 40%);
 }
 
 a:hover {
@@ -80,7 +77,9 @@ a:hover {
 }
 
 #utility-nav {
-  background-color: rgba(8, 20, 31, 0.55);
+  background: linear-gradient(to right, rgba(8, 20, 31, 0.55), #ffffff);
+
+	/* rgba(8, 20, 31, 0.55); */
   border-bottom: 1px solid rgba(255, 255, 255, 0.12);
 }
 
@@ -96,7 +95,7 @@ a:hover {
 }
 
 #utility-nav a {
-  color: #e2e8f0;
+  color: black;
   font-size: 0.8125rem;
   font-weight: 500;
   text-decoration: none;
@@ -196,7 +195,7 @@ a:hover {
   width: 100%;
 }
 
-/* Optional: Prevent menu items from squishing or wrapping to a second line */
+/* Prevent menu items from squishing or wrapping to a second line */
 .main-nav a, 
 .main-nav li {
   white-space: nowrap;
@@ -207,3 +206,43 @@ a:hover {
 display: flex;
 justify-content: space-between;
 }
+
+
+
+/*------------------ End Of Navbars -------------------*/
+
+
+
+.card-list {
+	
+display: grid;
+  grid-template-columns: repeat(2, 6fr);
+  gap: 16px;
+	}
+.card {
+        display: flex;
+	height: 260px;
+	width: 260px;
+}
+/* logo moved up onto navbar */
+#branding img {
+
+	display: block;
+	height: auto;
+	max-height: 64px;
+}
+/*--------------------------*/
+
+.quick-links {
+
+   display: grid;
+   grid-template-columns: repeat(2, 6fr);
+   gap: 16px;
+         }
+ .quick-link-list {
+         display: flex;
+         height: 260px;
+         width: 260px;
+	 grid-template-columns: repeat(2, 6fr);
+ }
+
