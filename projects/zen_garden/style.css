@@ -1,7 +1,7 @@
 /*
   ITD110 Zen Garden Project
   Your name: Daylen Cobb
-  Your design concept (one sentence): I gonna go for a modern university website style design using whites, greys, blacks, yellows, oranges, and beiges.
+  Your design concept (one sentence): I gonna go for a modern university website kind of like the current Arlington Tech website but have lighter colors like whites, greys, blacks, yellows, and beiges.
 
   All of your CSS goes in this file.
 */
@@ -267,7 +267,7 @@ justify-content: space-between;
 }
 
 .event-date{
-    color:#6b4a43;
+    color:black;
 }
 
 .event h3 a{
@@ -313,3 +313,28 @@ justify-content: space-between;
     padding-left: 5vw;
 }
 
+#hero-image {
+  display: flex;
+  align: center;
+}
+
+/*--------------------------------*/
+
+#hero {
+  display: flex;
+  align-items: center; /* Vertically centers the text and image */
+  gap: 2rem; /* Adds space between the image and text */
+  padding: 2rem;
+}
+
+.hero-image {
+  flex: 1; /* Allows the image to grow and shrink */
+  max-width: 50%; /* Prevents the image from taking over the whole row */
+  height: auto; /* Keeps the image proportions intact */
+  object-fit: cover;
+}
+
+.hero-text {
+  flex: 1; /* Gives the text the other half of the space */
+
+}
