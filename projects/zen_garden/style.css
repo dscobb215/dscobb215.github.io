@@ -248,7 +248,7 @@ justify-content: space-between;
 }
 
 #news h2{
-    color:#287524;
+    color:black;
     font-weight:bold;
     text-align:center;
     margin-top:2rem;
@@ -263,7 +263,7 @@ justify-content: space-between;
 }
 
 #events h2{
-    color:#287524;
+    color:black;
 }
 
 .event-date{
@@ -305,7 +305,7 @@ justify-content: space-between;
 
 #quick-links h2{
     text-align:center;
-    color: #287524;
+    color:black;
 }
 
 #social img{
