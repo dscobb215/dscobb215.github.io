@@ -213,17 +213,6 @@ justify-content: space-between;
 
 
 
-.card-list {
-	
-display: grid;
-  grid-template-columns: repeat(2, 6fr);
-  gap: 16px;
-	}
-.card {
-        display: flex;
-	height: 260px;
-	width: 260px;
-}
 /* logo moved up onto navbar */
 #branding img {
 
@@ -233,30 +222,94 @@ display: grid;
 }
 /*--------------------------*/
 
-.quick-links {
-
-   display: grid;
-   grid-template-columns: repeat(2, 6fr);
-   gap: 16px;
-         }
-
- .quick-link-list{
-display:flex;
-list-style-type:none;/*gets rid of bullet points*/
-grid-template-columns: repeat(4, 1fr);
-gap: 1rem;
-margin: 0, auto;
-padding:0px;
-width: 90vw;
-text-align: left;
-align: left;
-list-style: none;
-margin-left: 0vw;
-background-color: lemonchiffon;
+.card-list{
+    display:grid;
+    grid-template-columns:repeat(3, 1fr);
+    gap: 1rem;
+    width:90vw;
+    margin:0 auto;
+    padding:0;
+    text-align: center;
 }
 
-.quick-link-list img{
-    width: 20vw;
-    height: 20vw;
+.card img{
+    width:100%;
+    aspect-ratio: 4 / 3;
+    object-fit:cover;
+}
+
+.card a, .date{
+    text-decoration:none;
+    color:#6b4a43;
+}
+
+.card-list p{
+    font-family: 'Aboreto', sans-serif; 
+}
+
+#news h2{
+    color:#287524;
+    font-weight:bold;
+    text-align:center;
+    margin-top:2rem;
+}
+
+.more-link a{
+    text-decoration:none;
+    color:black;
+    border: 1px black solid;
+    background-color:white;
+    padding:2px;
+}
+
+#events h2{
+    color:#287524;
+}
+
+.event-date{
+    color:#6b4a43;
+}
+
+.event h3 a{
+    text-decoration:none;
+    color:black;
+}
+.quick-link-list{
+    display:grid;
+    grid-template-columns:repeat(3, 1fr);
+    gap: 1rem;
+    width:90vw;
+    margin:0 auto;
+    padding:0;
+    text-align:center;
+    list-style: none;
+}
+
+.quick-link-list li a{
+    aspect-ratio: 1/1;
+    object-fit:cover;
+    display:block;
+    list-style: none;
+    color:black;
+    text-decoration:none;
+    font-weight: bold;
+}
+
+.quick-link-list li img{
+    aspect-ratio: 1/1;
+    object-fit:cover;
+    display:block;
+    width: 75%;
+    margin: 0 auto;
+}
+
+#quick-links h2{
+    text-align:center;
+    color: #287524;
+}
+
+#social img{
+    width: 10vw;
+    padding-left: 5vw;
 }
 
