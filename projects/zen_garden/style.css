@@ -109,6 +109,7 @@ a:focus {            /*----hover when tab is pressed----*/
   text-decoration: none;
   display: inline-block;
   padding: 2px 4px;
+  font-family: "Arial" Roboto, Helvetica, sans-serif;
 }
 
 #utility-nav a:hover {
